@@ -107,16 +107,6 @@ Foi utilizado um gráfico de barras para representar a frequência das skills t�
 
 ---
 
-## 🚀 Possíveis Próximos Passos
-
-- Ampliar a coleta de vagas para obter resultados mais representativos
-- Analisar skills combinando **título + descrição**
-- Agrupar habilidades por categorias (Dados, BI, ML, Cloud)
-- Aplicar análise de texto mais avançada (TF-IDF, NLP)
-- Criar dashboards interativos no Power BI
-
----
-
 ## 📌 Conclusão
 
 Mesmo com uma base de dados reduzida, o projeto demonstra uma abordagem prática de **análise exploratória de dados aplicada ao mercado de trabalho**, utilizando Python e Pandas para extrair insights relevantes a partir de dados textuais.
